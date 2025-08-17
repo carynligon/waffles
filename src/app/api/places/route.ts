@@ -25,7 +25,7 @@ export async function GET(request: NextRequest) {
       }
       
       if (priceRange) {
-        conditions.push(eq(breakfastPlaces.priceRange, priceRange as any));
+        conditions.push(eq(breakfastPlaces.priceRange, priceRange as 'budget' | 'moderate' | 'expensive'));
       }
       
       if (isVisited !== null) {

@@ -41,7 +41,7 @@ export default function Home() {
           </div>
           <h3 className="mt-4 text-lg font-semibold text-gray-900">Track Places</h3>
           <p className="mt-2 text-gray-600">
-            Save breakfast spots you want to visit and keep track of where you've been.
+            Save breakfast spots you want to visit and keep track of where you&apos;ve been.
           </p>
         </div>
         
@@ -51,7 +51,7 @@ export default function Home() {
           </div>
           <h3 className="mt-4 text-lg font-semibold text-gray-900">Review & Rate</h3>
           <p className="mt-2 text-gray-600">
-            Leave notes and ratings for places you've visited to remember what you loved.
+            Leave notes and ratings for places you&apos;ve visited to remember what you loved.
           </p>
         </div>
         
